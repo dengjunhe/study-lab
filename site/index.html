@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>StudyLab 共研 · 让课题长出队伍和成果</title>
+    <meta
+      name="description"
+      content="StudyLab（共研）是面向课程大作业、学科竞赛与科研训练的协作工作台：一句话定题、证据画布、邀请队友、Agent 协作、一键导出开题报告。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到主要内容</a>
+
+    <header class="top">
+      <div class="wrap top__in">
+        <a class="brand" href="#top" aria-label="StudyLab 共研 首页">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+              <path d="M6 24V9.5L16 4l10 5.5V24" stroke="currentColor" stroke-width="1.6" />
+              <path d="M11 24v-9h10v9" stroke="currentColor" stroke-width="1.6" />
+              <path d="M4 24h24" stroke="currentColor" stroke-width="1.6" />
+              <circle cx="16" cy="11" r="1.6" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand__text"><b>StudyLab</b><i>共研</i></span>
+        </a>
+        <nav class="nav" aria-label="页面导航">
+          <a href="#flow">主线流程</a>
+          <a href="#shots">界面</a>
+          <a href="#capability">核心能力</a>
+          <a href="#arch">架构</a>
+          <a href="#scope">1.0 边界</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>学习科研 · 协作工作台 · 1.0</p>
+          <h1>让一个模糊的课题，<br />长成一支能交付的队伍<br />和一份可交的成果。</h1>
+          <p class="lede">
+            课程大作业、学科竞赛、科研训练，最难的不是写，而是<strong>选题、找资料、分工、把过程留下来</strong>。
+            StudyLab 把这四件事放进同一张共享画布，让 AI 的产出成为团队的公共资产，而不是聊天记录。
+          </p>
+          <ul class="chips" aria-label="技术栈">
+            <li>Next.js 16 App Router</li>
+            <li>Supabase Postgres / Auth / RLS</li>
+            <li>Storage 私有桶</li>
+            <li>Realtime 实时协作</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band" id="flow">
+        <div class="wrap">
+          <h2>主线流程</h2>
+          <p class="sub">从一句话到一份开题报告，六步都在同一张画布上发生。</p>
+          <ol class="flow">
+            <li>
+              <span class="flow__n">01</span>
+              <h3>说兴趣</h3>
+              <p>一句话描述想研究什么，不需要先想好题目。</p>
+            </li>
+            <li>
+              <span class="flow__n">02</span>
+              <h3>五轮定题</h3>
+              <p>沿对象、现象、资料、产出、约束五个维度追问，产出可编辑的定题提案。</p>
+            </li>
+            <li>
+              <span class="flow__n">03</span>
+              <h3>证据画布</h3>
+              <p>问题、资料、结论、笔记四类节点；连线表示支持关系，结论缺证据会被标出来。</p>
+            </li>
+            <li>
+              <span class="flow__n">04</span>
+              <h3>邀请队友</h3>
+              <p>邀请码加入课题，owner 与 member 两级权限，画布实时同步。</p>
+            </li>
+            <li>
+              <span class="flow__n">05</span>
+              <h3>Agent 协作</h3>
+              <p>选中节点向研究助理提问，结论写回同一张画布，队友立刻可见。</p>
+            </li>
+            <li>
+              <span class="flow__n">06</span>
+              <h3>导出开题</h3>
+              <p>一键生成开题报告 DOCX，参考文献按 GB/T 7714 排版。</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="band band--alt" id="shots">
+        <div class="wrap">
+          <h2>界面</h2>
+          <p class="sub">1.0 开发版实拍。截图已移除开发期调试标识。</p>
+          <figure class="shot">
+            <img
+              src="assets/landing.jpg"
+              alt="StudyLab 入口页：左侧是产品主张，右侧是一句话定题输入框，下方是证据画布预览"
+              width="1600"
+              height="1012"
+              loading="lazy"
+            />
+            <figcaption>入口：一句话定题。输入兴趣后进入五轮追问，也可以直接创建课题。</figcaption>
+          </figure>
+          <figure class="shot">
+            <img
+              src="assets/workspace.jpg"
+              alt="StudyLab 工作区：左侧证据画布上有问题、资料、结论、笔记节点与支持连线，右侧是研究助理面板"
+              width="1600"
+              height="942"
+              loading="lazy"
+            />
+            <figcaption>工作区：证据画布与研究助理。顶部显示在线人数、导出入口与邀请码。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="band" id="capability">
+        <div class="wrap">
+          <h2>核心能力</h2>
+          <p class="sub">每一项都对应画布上可验证的行为，不是概念描述。</p>
+          <div class="cards">
+            <article class="card">
+              <h3>定题向导</h3>
+              <p>两阶段模型调用：先出五个引导问题，再出定题提案。没有模型 Key 或调用超时，自动退回固定模板，流程不中断。</p>
+            </article>
+            <article class="card">
+              <h3>证据画布</h3>
+              <p>节点与连线全部写入 append-only 操作日志，按序号回放。断线重连做全量补偿，多人同时编辑不丢操作。</p>
+            </article>
+            <article class="card">
+              <h3>资料与引用</h3>
+              <p>PDF / DOCX / TXT 直传私有桶，服务端抽取文本。引用按 GB/T 7714 生成，缺字段用占位，不编造文献。</p>
+            </article>
+            <article class="card">
+              <h3>Agent 协作</h3>
+              <p>系统提示词只在服务端组装，前端只传节点 ID。AI 产出经同一个写口落画布，不存在第二条写入路径。</p>
+            </article>
+            <article class="card">
+              <h3>开题导出</h3>
+              <p>只读回放画布生成 DOCX。证据只认资料与笔记，AI 产出不计证据；没有有效参考文献时整节省略。</p>
+            </article>
+            <article class="card">
+              <h3>邀请与权限</h3>
+              <p>每张表都有行级安全策略，服务端再做一次成员校验。非成员看不到项目，也拿不到文件签名链接。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--alt" id="arch">
+        <div class="wrap">
+          <h2>架构上守住的几条线</h2>
+          <p class="sub">这些约束决定了协作结果是否可信。</p>
+          <ul class="lines">
+            <li>
+              <b>单一写口</b>
+              <span>所有画布变更只经 <code>canvas_ops</code> 操作日志，前端乐观更新后落库，Agent 与种子节点走同一条路。</span>
+            </li>
+            <li>
+              <b>双层权限</b>
+              <span>Postgres 行级安全策略之外，每个路由与服务端动作再校验一次项目成员身份，不靠隐藏按钮做权限。</span>
+            </li>
+            <li>
+              <b>私有桶 + 签名链接</b>
+              <span>资料桶不公开，下载走 60 秒签名 URL；成员重新解析走受控函数，不放宽表的写策略。</span>
+            </li>
+            <li>
+              <b>实时与补偿</b>
+              <span>Realtime 广播操作插入事件，按序号排序、按操作 ID 去重；漏事件时全量回放补齐。</span>
+            </li>
+            <li>
+              <b>凭据不出服务端</b>
+              <span>模型 Key 与演示账号凭据只在服务端读取，不进前端包，也不进日志。</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band" id="scope">
+        <div class="wrap">
+          <h2>1.0 的边界</h2>
+          <p class="sub">说清楚不做什么，和说清楚做了什么同样重要。</p>
+          <div class="scope">
+            <div class="scope__col">
+              <h3>已实现</h3>
+              <ul>
+                <li>一句话定题向导（AI 定制 / 固定模板双路径）</li>
+                <li>证据画布：四类节点、支持连线、缺证据标记</li>
+                <li>资料入库、文本抽取、GB/T 7714 引用与重新解析</li>
+                <li>邀请码协作、owner / member 权限、双账号实时同步</li>
+                <li>研究助理 SSE 流式写回画布</li>
+                <li>开题报告 DOCX 导出</li>
+              </ul>
+            </div>
+            <div class="scope__col scope__col--no">
+              <h3>明确不做</h3>
+              <ul>
+                <li>综述长文与答辩要点生成</li>
+                <li>PDF 导出与 Word 模板套用</li>
+                <li>删除资料与删除项目入口</li>
+                <li>扫描件 OCR</li>
+                <li>社区动态、私信、积分计费</li>
+                <li>多 Agent 自主调度</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--alt" id="run">
+        <div class="wrap">
+          <h2>关于本页与应用本体</h2>
+          <div class="note">
+            <p>
+              本页是<strong>静态产品介绍页</strong>，不提供在线试用。StudyLab 应用本体是 Next.js 16
+              服务端渲染应用，依赖服务端动作、路由处理器与会话中间件，需要托管在支持 Node 运行时的平台，并连接一个
+              Supabase 项目（Postgres / Auth / RLS / Storage / Realtime）。
+            </p>
+            <p>
+              初始化顺序：<code>supabase/schema.sql</code> → <code>0002_files_materials.sql</code> →
+              <code>0003_material_path_and_extraction_rpc.sql</code>，并在 Auth 中关闭邮箱确认。模型与演示凭据通过服务端环境变量注入。
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot__in">
+        <span>StudyLab 共研 · 1.0</span>
+        <span>静态介绍页 · 应用本体需自行部署</span>
+      </div>
+    </footer>
+  </body>
+</html>

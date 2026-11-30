@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+*.tsbuildinfo
+.DS_Store
+
+# 开发期产物：本地保留，不入库
+.screenshots/
+# 作品帖原始素材（含开发指示器 / 测试账号，不入库）
+submission-assets/raw/
+.shots/
+.trae-html-share-packages/
+color-previews/
+.workbuddy/
+next-env.d.ts
+site/dist/
+*.qoder.site

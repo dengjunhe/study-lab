@@ -1,0 +1,29 @@
+StudyLab 作品帖配图清单
+
+01-product/
+  landing.png        落地页 C 主题，1440 宽，无 dev 指示器
+  login-demo.png     登录页，含「评委演示入口」，用于「怎么用」第 1 步
+  dashboard.png      工作台，已裁掉右侧空白和测试账号
+  workspace.png      证据画布，已去掉 dev 指示器；含未连接证据标记
+
+02-before-after/
+  landing-before.png Style v2 前的纸张/衬线版
+  landing-after.png  Style v2 后的 C 夜靛版
+
+03-agent-evidence/
+  qoder-module-plan.png  Qoder 的模块方案与拍板记录
+  supabase-tables.png    public 表清单
+
+04-export/
+  studylab-report-demo.docx  演示开题报告
+
+raw/
+  含 dev 指示器的原图，仅备份，不要直接发。
+
+对应帖子六张截图：
+  1 三 Agent 交接：qoder-module-plan.png；缺一张 WorkBuddy 的任务看板/交接截图
+  2 Qoder schema：supabase-tables.png；建议补 Supabase Table Editor 或迁移 SQL 截图
+  3 证据画布：workspace.png；建议再截一张放大后的「未连接证据 / 支持边」特写
+  4 Style v2 before/after：02-before-after 两张
+  5 性能 before/after：暂无截图；补终端或浏览器 Performance 截图，或直接用帖子表格
+  6 导出 DOCX：04-export 的 docx；补一张 Word 第一页截图
